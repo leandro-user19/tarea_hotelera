@@ -1,19 +1,17 @@
 public class HabitacionFamiliar extends Suite {
 
     private int numeroPersonas;
-    private double descuentoFamiliar;
 
     public HabitacionFamiliar(String codigo, String tipoHabitacion, double tarifaBase, int numeroNoches, boolean disponible,
                               String nombre, String cedula, boolean desayunoIncluido, double costoServicioBasico,
                               boolean servicio, double recargo, boolean jacuzzi, boolean servicioPremium,
-                              int numeroPersonas, double descuentoFamiliar) {
+                              int numeroPersonas) {
 
         super(codigo, tipoHabitacion, tarifaBase, numeroNoches, disponible,
                 nombre, cedula, desayunoIncluido, costoServicioBasico,
                 servicio, recargo, jacuzzi, servicioPremium);
 
         setNumeroPersonas(numeroPersonas);
-        setDescuentoFamiliar(descuentoFamiliar);
     }
 
     public int getNumeroPersonas() {
@@ -38,9 +36,6 @@ public class HabitacionFamiliar extends Suite {
 
 
 
-    public double getDescuentoFamiliar() {
-        return descuentoFamiliar;
-    }
 
     @Override
     public double descuento() {
@@ -53,8 +48,5 @@ public class HabitacionFamiliar extends Suite {
         }
     }
 
-    public void setDescuentoFamiliar(double descuentoFamiliar) {
-        this.descuentoFamiliar = descuentoFamiliar;
-    }
 }
 
