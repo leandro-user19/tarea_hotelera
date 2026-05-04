@@ -31,8 +31,20 @@ public abstract class Habitacion {
     }
 
     public void liberar(){
-        disponible=true;
-        System.out.println("La habitación ya está disponible");
+        if(!disponible){
+            disponible = true;
+            System.out.println("Habitación liberada");
+        } else {
+            System.out.println("Ya estaba disponible");
+        }
+    }
+
+    @Override
+    public String toString() {
+        return "Codigo: " + codigo +
+                "\nTipo: " + tipoHabitacion +
+                "\nCliente: " + nombre +
+                "\nCedula: " + cedula;
     }
 
     public abstract double hospedajeBasesubtotal();
@@ -45,8 +57,8 @@ public abstract class Habitacion {
 
 
     public void mostrarDatos(){
-        System.out.println("Nombre: "+nombre);
-        System.out.println("Cedula: "+cedula);
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Cedula: " + cedula);
     }
 
     public String getCodigo() {
