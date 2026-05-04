@@ -33,7 +33,7 @@ public class HabitacionSimple extends Habitacion{
 
     @Override
     public double hospedajeBasesubtotal() {
-        return getTarifaBase(35)*getNumeroNoches();
+        return getTarifaBase()*getNumeroNoches();
     }
 
     @Override

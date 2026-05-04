@@ -65,7 +65,7 @@ public abstract class Habitacion {
         this.tipoHabitacion = tipoHabitacion;
     }
 
-    public double getTarifaBase(int i) {
+    public double getTarifaBase() {
         return tarifaBase;
     }
 
